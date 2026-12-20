@@ -1,0 +1,4 @@
+node_modules/
+target/
+Prover.toml
+.DS_Store

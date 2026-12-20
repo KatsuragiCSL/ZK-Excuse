@@ -1,0 +1,6 @@
+[package]
+name = "zk_excuse"
+type = "bin"
+authors = [""]
+
+[dependencies]
